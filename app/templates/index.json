@@ -1,0 +1,6 @@
+[
+  {"id": "paper_fig2", "title": "Мережа зі статті [1] (рис. 2)", "file": "paper_fig2.csv", "optional": true,
+   "description": "Додайте файл paper_fig2.csv (a,b,delay,capacity) у цю папку — шаблон з’явиться автоматично."},
+  {"id": "training_8", "title": "Навчальна мережа (8 вузлів)", "file": "training_8.csv",
+   "description": "Кільце з двома хордами: зручно спостерігати, як методи обходять недовірений вузол."}
+]

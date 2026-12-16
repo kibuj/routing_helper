@@ -1,0 +1,3 @@
+﻿experiment,scenario,network_type,nodes,seed,repeats_requested,repeats_used,trust_model,trust_parameter,traffic,lambda,method,P,UTN,UTP,UTS,MLU,util_p95,overloaded_links,overloaded_flow_share,hops,stretch,reach,runtime,UTN_ci,UTP_ci,UTS_ci,MLU_ci,util_p95_ci,overloaded_links_ci,overloaded_flow_share_ci,hops_ci,stretch_ci,reach_ci,runtime_ci
+checks,check_5_M5_lam01,geo,30,1,1,1,none,0,uniform,0.1,M1,,0.0,0.0,0.0,0.10000000000000006,0.05666666666666652,0.0,0.0,2.9264367816091954,1.0,1.0,4.762199998367578,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+checks,check_5_M5_lam01,geo,30,1,1,1,none,0,uniform,0.1,M5,,0.0,0.0,0.0,0.1050000000000001,0.043333333333333265,0.0,0.0,2.9264367816091954,1.0,1.0,21.411800000350922,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

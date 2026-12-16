@@ -1,0 +1,164 @@
+{
+  "name": "E2 B_untrusted_DEF",
+  "network": {
+    "nodes": [
+      {
+        "id": 0,
+        "x": 0.05,
+        "y": 0.550685543082457,
+        "label": "A"
+      },
+      {
+        "id": 1,
+        "x": 0.14432424549979478,
+        "y": 0.32039171142597406,
+        "label": "B"
+      },
+      {
+        "id": 2,
+        "x": 0.20125076632366307,
+        "y": 0.7481488632041224,
+        "label": "C"
+      },
+      {
+        "id": 3,
+        "x": 0.46881252789724015,
+        "y": 0.7575866584073687,
+        "label": "D"
+      },
+      {
+        "id": 4,
+        "x": 0.4001192214445179,
+        "y": 0.24241334159263128,
+        "label": "E"
+      },
+      {
+        "id": 5,
+        "x": 0.7075260546873797,
+        "y": 0.5955122472925634,
+        "label": "F"
+      },
+      {
+        "id": 6,
+        "x": 0.9500000000000001,
+        "y": 0.5369870909155542,
+        "label": "G"
+      },
+      {
+        "id": 7,
+        "x": 0.6738685845482267,
+        "y": 0.33818287760788046,
+        "label": "H"
+      },
+      {
+        "id": 8,
+        "x": 0.9235942016125945,
+        "y": 0.33427360742125417,
+        "label": "I"
+      }
+    ],
+    "edges": [
+      {
+        "a": 0,
+        "b": 1,
+        "delay": 1.0,
+        "capacity": 1.0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "delay": 1.0,
+        "capacity": 1.0
+      },
+      {
+        "a": 1,
+        "b": 4,
+        "delay": 1.0,
+        "capacity": 1.0
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "delay": 1.0,
+        "capacity": 1.0
+      },
+      {
+        "a": 3,
+        "b": 5,
+        "delay": 1.0,
+        "capacity": 1.0
+      },
+      {
+        "a": 4,
+        "b": 7,
+        "delay": 1.0,
+        "capacity": 1.0
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "delay": 1.0,
+        "capacity": 1.0
+      },
+      {
+        "a": 5,
+        "b": 7,
+        "delay": 1.0,
+        "capacity": 1.0
+      },
+      {
+        "a": 6,
+        "b": 8,
+        "delay": 1.0,
+        "capacity": 1.0
+      },
+      {
+        "a": 7,
+        "b": 8,
+        "delay": 1.0,
+        "capacity": 1.0
+      }
+    ],
+    "generator": null
+  },
+  "trust": {
+    "untrusted": [
+      3,
+      4,
+      5
+    ],
+    "random_share": null,
+    "random_zone": null
+  },
+  "traffic": {
+    "model": "uniform",
+    "hotspot": null,
+    "hotspot_share": 50.0,
+    "flows": [],
+    "load": 0.7,
+    "absolute": false
+  },
+  "methods": [
+    "M1",
+    "M6",
+    "M7",
+    "M8"
+  ],
+  "params": {
+    "penalty": 10.0,
+    "beta": 2.0,
+    "cref": null
+  },
+  "reference": "M1",
+  "weights": {
+    "trust": 3,
+    "length": 3,
+    "load": 3,
+    "reach": 3,
+    "stability": 3
+  },
+  "repeats": 1,
+  "seed": 1,
+  "vary_network": false,
+  "whatif": null
+}
